@@ -1,0 +1,2 @@
+apiRestAPIGetEmp();
+App.backToPage(AllEmp);

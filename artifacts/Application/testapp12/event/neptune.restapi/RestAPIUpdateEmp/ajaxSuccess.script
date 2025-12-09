@@ -1,0 +1,2 @@
+// Use MessageToast with default properties
+sap.m.MessageToast.show("Employee Details Updated!!");
